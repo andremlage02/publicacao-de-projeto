@@ -68,7 +68,7 @@ inputTags.addEventListener("keypress", async (evento) => {
                 const tagExiste = await verificaTagsDisponiveis(tagTexto);
                 if (tagExiste) {
                     const tagNova = document.createElement("li");
-                    tagNova.innerHTML = `<p>${tagTexto}</p> <img src="./img/close-black.svg" class="remove-tag">`
+                    tagNova.innerHTML = `<p>${tagTexto}</p> <img src="./close-black.svg" class="remove-tag">`
                     listaTags.appendChild(tagNova);
                     inputTags.value = "";
                 } else {
@@ -123,7 +123,7 @@ botaoDescartar.addEventListener("click", (evento) => {
     const formulario = document.querySelector("form");
     formulario.reset();
 
-    imagemPrincipal.src = "./img/imagem1.png";
+    imagemPrincipal.src = "./imagem1.png";
     nomeDaImagem.textContent = "image_projeto.png";
 
     listaTags.innerHTML = "";
